@@ -1,4 +1,4 @@
-# BalancerIQ - Virtual Protocol Integration
+# BalancerIQ
 
 An AI-powered automated portfolio management platform that leverages Virtual Protocol's Autonomous Computing Protocol (ACP) for intelligent portfolio rebalancing. This system uses advanced machine learning models to analyze market conditions and automatically execute optimal portfolio adjustments through decentralized AI agents.
 

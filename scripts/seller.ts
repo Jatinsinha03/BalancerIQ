@@ -15,7 +15,7 @@ const { AcpContractClient, AcpJobPhases, AcpJob } = pkg;
 const SELLER_AGENT_WALLET_ADDRESS = process.env.SELLER_AGENT_WALLET_ADDRESS as `0x${string}`;
 const SELLER_ENTITY_ID = Number(process.env.SELLER_ENTITY_ID);
 const WHITELISTED_WALLET_PRIVATE_KEY = process.env.WHITELISTED_WALLET_PRIVATE_KEY as `0x${string}`;
-const FLASK_BASE_URL = process.env.FLASK_BASE_URL || 'http://127.0.0.1:5001'; // your Flask app
+const FLASK_BASE_URL = process.env.FLASK_BASE_URL || 'https://lstmrebalancerapp-production-2da0.up.railway.app'; // your Flask app
 
 if (!SELLER_AGENT_WALLET_ADDRESS || !SELLER_ENTITY_ID || !WHITELISTED_WALLET_PRIVATE_KEY) {
   throw new Error('Missing env: SELLER_AGENT_WALLET_ADDRESS, SELLER_ENTITY_ID, WHITELISTED_WALLET_PRIVATE_KEY');
