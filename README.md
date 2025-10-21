@@ -266,3 +266,7 @@ Market Data → LSTM Model → Risk Adjustment → Portfolio Optimization → Al
 - **Advanced Job Types**: Complex multi-step portfolio strategies
 
 ---
+
+## Screenshots
+
+<img width="1003" height="287" alt="Screenshot 2025-10-20 at 1 44 34 AM" src="https://github.com/user-attachments/assets/b312a236-0a42-4316-aa77-8edc795d52a9" />
